@@ -1,18 +1,20 @@
 # HR Analytics & Employee Attrition Prediction
 
 ## Project Overview
-This project focuses on analyzing the historical IBM HR dataset to uncover key factors influencing voluntary employee turnover. Using data science techniques and predictive machine learning models, the system enables HR management to proactively identify attrition risks and optimize workforce retention strategies.
+This project analyzes the IBM HR Analytics Employee Attrition dataset (1,470 employee records and 35 attributes) to identify key turnover drivers, predict employee attrition risk using machine learning, and support proactive HR retention decisions.
 
 ## Key Objectives
-- Identify key attrition drivers (OverTime, Compensation, Career Growth, Job Satisfaction).
-- Build a predictive ML model to estimate employee flight-risk scores.
-- Create an interactive Power BI dashboard for executive HR decision-making.
+- Identify key attrition drivers (such as OverTime, compensation, tenure, and job/role factors).
+- Build and evaluate predictive classification models (Logistic Regression and Random Forest) to estimate attrition risk.
+- Present clear insights and actionable recommendations through visual summaries and presentation materials.
 
 ## Tech Stack
-- **Languages:** Python 3.x
-- **Libraries:** Pandas, NumPy, Scikit-Learn, Seaborn, Matplotlib
-- **BI & Visualization:** Power BI Desktop
+- **Languages & Environment:** Python 3.x, Google Colab
+- **Libraries:** Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn
+- **Visualization & Reporting:** Infographic, Presentation Slides, Power BI / BI Visuals
 - **Version Control:** Git & GitHub
 
 ## Repository Structure
-- `/docs`: Contains Project Planning, Literature Review, Requirements Gathering, and Proposal documents.
+- `docs/`: Project planning, literature review, requirements gathering, proposal documents, and infographic/presentation content notes.
+- `src/`: Source code pipeline and exported datasets/outputs (`hr_attrition_cleaned.csv`, `hr_kpi_summary.csv`, `model_evaluation_metrics.csv`, `top_attrition_drivers.csv`).
+- `presentation_and_infographic/`: Final infographic, analytical visual charts, and presentation deck.
